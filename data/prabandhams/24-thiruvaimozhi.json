@@ -1,0 +1,62 @@
+{
+  "id": "thiruvaimozhi",
+  "name": "திருவாய்மொழி",
+  "nameEn": "Thiruvaimozhi",
+  "order": 24,
+  "alwar": "நம்மாழ்வார்",
+  "alwarEn": "Nammalwar",
+  "pasurams": [
+    {
+      "num": "1.1.1",
+      "tamil": [
+        "உயர்வற உயர்நலம் உடையவன் யவன் அவன்",
+        "மயர்வற மதிநலம் அருளினன் யவன் அவன்",
+        "அயர்வறும் அமரர்கள் அதிபதி யவன் அவன்",
+        "துயரறு சுடரடி தொழுது எழு என் மனனே"
+      ],
+      "translit": [
+        "uyarvaṟa uyarnalam uḍaiyavan yavan avan",
+        "mayarvaṟa madhinalam aruḷinan yavan avan",
+        "ayarvaṟum amarargaḷ adhipadhi yavan avan",
+        "thuyaraṟu suḍaraḍi thozhudhu ezhu en mananē"
+      ],
+      "meaning": "தனக்கு மேல் உயர்வில்லாத உயர்ந்த குணங்களை உடையவன் எவனோ அவன்; மயக்கம் நீங்கும்படி எனக்கு மதிநலத்தை (ஞானமும் பக்தியும்) அருளியவன் எவனோ அவன்; மறதியே இல்லாத நித்யசூரிகளுக்குத் தலைவன் எவனோ அவன்; அவனுடைய துயர் தீர்க்கும் ஒளிமிக்க திருவடிகளைத் தொழுது உய்வாய், என் மனமே!",
+      "english": "He whose supreme qualities nothing surpasses; He who graced me with knowledge and devotion free of confusion; He who is Lord of the ever-free souls — O my mind, worship His radiant feet that end all sorrow, and rise!",
+      "acharya": "நம்பிள்ளை (ஈடு)",
+      "vyakhyanam": "ஆழ்வார் முதலில் அவனுடைய பரத்துவத்தையும், பின் தமக்குச் செய்த அருளையும், பின் நித்யசூரிகளுக்கு அவன் தலைவனாக இருப்பதையும் சொல்கிறார். நடு வரியே முக்கியம்: தம் ஞானம் தம் முயற்சியால் வந்ததல்ல, அவன் கொடுத்த கொடை. இதை உணர்ந்து தம் மனத்தையே தொழச் சொல்கிறார்.",
+      "themes": {
+        "paratvam": "‘உயர்வற உயர்நலம்’: ஒப்பும் மிக்கும் இல்லாத குணங்கள்.",
+        "upaya": "‘மயர்வற மதிநலம் அருளினன்’: பக்தியும் அவன் கொடையே, நம் முயற்சி அல்ல."
+      },
+      "desams": []
+    },
+    {
+      "num": "6.10.10",
+      "tamil": [
+        "அகலகில்லேன் இறையும் என்று அலர்மேல் மங்கை உறை மார்பா",
+        "நிகரில் புகழாய் உலகம் மூன்று உடையாய் என்னை ஆள்வானே",
+        "நிகரில் அமரர் முனிக் கணங்கள் விரும்பும் திருவேங்கடத்தானே",
+        "புகல் ஒன்றில்லா அடியேன் உன் அடிக்கீழ் அமர்ந்து புகுந்தேனே"
+      ],
+      "translit": [
+        "agalagillēn iṟaiyum enṟu alarmēl mangai uṟai mārbā",
+        "nigaril pugazhāy ulagam mūnṟu uḍaiyāy ennai āḷvānē",
+        "nigaril amarar munik kaṇangaḷ virumbum thiruvēngaḍaththānē",
+        "pugal onṟillā aḍiyēn un aḍikkīzh amarndhu pugundhēnē"
+      ],
+      "meaning": "‘ஒரு கணமும் உன்னைப் பிரியமாட்டேன்’ என்று தாமரையில் பிறந்த பிராட்டி வீற்றிருக்கும் திருமார்பனே! ஒப்பற்ற புகழுடையவனே! மூவுலகங்களையும் உடையவனே! என்னை ஆள்பவனே! ஒப்பற்ற தேவர்களும் முனிவர் கூட்டங்களும் விரும்பும் திருவேங்கடத்தானே! வேறு புகல் ஒன்றும் இல்லாத அடியேன் உன் திருவடிக்கீழ் வந்து சேர்ந்தேன்.",
+      "english": "O Lord on whose chest dwells the Lady who says 'I cannot leave You even for a moment'! O Lord of unmatched glory, owner of the three worlds, my master, Lord of Thiruvenkatam loved by gods and sages — I, Your servant with no other refuge, have come to rest at Your feet.",
+      "acharya": "நம்பிள்ளை (ஈடு)",
+      "vyakhyanam": "இது நம்மாழ்வாரின் சரணாகதி; த்வய மந்திரத்தின் பொருளை ஆசார்யர்கள் இதில் காண்கிறார்கள். அவன் மார்பை விட்டு அகலாத பிராட்டி முதலில் சொல்லப்படுகிறாள்: அவளே புருஷகாரம். ‘புகல் ஒன்றில்லா’ என்பது ஆகிஞ்சன்யம், வேறு உபாயமோ புகலிடமோ இல்லாத நிலை. அவன் எல்லோருக்கும் எட்டும்படி நிற்கும் திருவேங்கடத்தில் இந்தச் சரணாகதி செய்யப்படுகிறது.",
+      "themes": {
+        "saranagati": "சரணாகதிக்குத் தலையான பாசுரம்: ‘உன் அடிக்கீழ் அமர்ந்து புகுந்தேனே’.",
+        "thayar": "‘அகலகில்லேன் இறையும்’ என்னும் பிராட்டியை முன்னிட்டுச் செய்யும் சரணாகதி.",
+        "soulabhyam": "அடியார்கள் அணுகும்படி திருவேங்கடத்தில் நிற்கும் எளிமை.",
+        "upaya": "‘புகல் ஒன்றில்லா அடியேன்’: அவனைத் தவிர வேறு புகல் இல்லை."
+      },
+      "desams": [
+        "திருவேங்கடம்"
+      ]
+    }
+  ]
+}

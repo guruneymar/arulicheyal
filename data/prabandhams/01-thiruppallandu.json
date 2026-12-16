@@ -1,0 +1,34 @@
+{
+  "id": "thiruppallandu",
+  "name": "திருப்பல்லாண்டு",
+  "nameEn": "Thiruppallandu",
+  "order": 1,
+  "alwar": "பெரியாழ்வார்",
+  "alwarEn": "Periyalwar",
+  "pasurams": [
+    {
+      "num": "1",
+      "tamil": [
+        "பல்லாண்டு பல்லாண்டு பல்லாயிரத்தாண்டு",
+        "பலகோடி நூறாயிரம்",
+        "மல்லாண்ட திண்தோள் மணிவண்ணா உன்",
+        "சேவடி செவ்வி திருக்காப்பு"
+      ],
+      "translit": [
+        "pallāṇḍu pallāṇḍu pallāyiraththāṇḍu",
+        "palakōḍi nūṟāyiram",
+        "mallāṇḍa thiṇthōḷ maṇivaṇṇā un",
+        "sēvaḍi sevvi thirukkāppu"
+      ],
+      "meaning": "பல ஆண்டுகள், பல்லாயிரம் ஆண்டுகள், பல கோடி நூறாயிரம் ஆண்டுகள் வாழ்வாயாக! மல்லர்களை வென்ற வலிய தோள்களை உடைய மணிவண்ணனே! உன் சிவந்த திருவடிகளின் அழகுக்கு என்றும் காப்பு உண்டாகட்டும்.",
+      "english": "May You live for many years, many thousands of years, crores of hundreds of thousands of years! O sapphire-hued Lord with strong shoulders that defeated the wrestlers, may the beauty of Your red feet be protected forever.",
+      "acharya": "பெரியவாச்சான் பிள்ளை",
+      "vyakhyanam": "தம்மைக் காக்கும்படி பெருமானை வேண்டாமல், பெருமானுக்கு என்ன தீங்கு வருமோ என்று ஆழ்வார் அஞ்சுகிறார். அவனுடைய மென்மையான அழகைக் கண்டு பொங்கும் பரிவால் அவன் பரத்துவத்தையே மறந்து காப்பிடுகிறார். அதனாலேயே இவர் ‘பெரியாழ்வார்’ எனப்படுகிறார்; திவ்யப்பிரபந்தமும் இப்பாசுரத்துடனேயே தொடங்குகிறது.",
+      "themes": {
+        "mangalasasanam": "மங்களாசாசனத்துக்கு முதலும் முன்மாதிரியுமான பாசுரம்: அன்பால் அவனுக்கு நன்மையை வேண்டுதல்.",
+        "kainkaryam": "எதையும் பெறுவதற்காக அல்லாமல், அவனுக்காகவே அவனைப் போற்றுதல்."
+      },
+      "desams": []
+    }
+  ]
+}

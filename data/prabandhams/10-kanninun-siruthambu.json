@@ -1,0 +1,37 @@
+{
+  "id": "kanninun-siruthambu",
+  "name": "கண்ணிநுண்சிறுத்தாம்பு",
+  "nameEn": "Kanninun Siruthambu",
+  "order": 10,
+  "alwar": "மதுரகவியாழ்வார்",
+  "alwarEn": "Madhurakavi Alwar",
+  "pasurams": [
+    {
+      "num": "1",
+      "tamil": [
+        "கண்ணி நுண் சிறுத்தாம்பினால் கட்டுண்ணப்",
+        "பண்ணிய பெருமாயன் என்னப்பனில்",
+        "நண்ணித் தென்குருகூர் நம்பி என்றக்கால்",
+        "அண்ணிக்கும் அமுதூறும் என் நாவுக்கே"
+      ],
+      "translit": [
+        "kaṇṇi nuṇ chiṟuththāmbināl kaṭṭuṇṇap",
+        "paṇṇiya perumāyan en appanil",
+        "naṇṇith thenkurugūr nambi enṟakkāl",
+        "aṇṇikkum amudhūṟum en nāvukkē"
+      ],
+      "meaning": "முடிச்சுகள் உள்ள மெல்லிய சிறு கயிற்றால் கட்டுண்ணும்படி தன்னைக் கொடுத்த பெருமாயனான என் அப்பனைவிட, தென்குருகூர் நம்பியை (நம்மாழ்வாரை) அடைந்து அவர் பெயரைச் சொன்னால், என் நாவுக்கு இனிக்கும்; அமுதம் ஊறும்.",
+      "english": "Rather than the great wondrous Lord, my father, who let Himself be tied with a thin knotted rope, I turn to the Nambi of southern Kurugur. When I say his name, it tastes sweet and nectar wells up on my tongue.",
+      "acharya": "நஞ்சீயர், பெரியவாச்சான் பிள்ளை",
+      "vyakhyanam": "மதுரகவியாழ்வார் கண்ணனின் தாமோதர லீலையைச் சொல்வது அதைக் கடந்து செல்வதற்காகவே: கட்டுண்ணும் அளவு எளியவனான பெருமானைவிடத் தம் ஆசார்யரான நம்மாழ்வாரே அவருக்கு இனியவர். ஆசார்ய அபிமானமே இறுதிப் புகல் என்பதைத் தெளிவாகக் காட்டும் பிரபந்தமாக ஆசார்யர்கள் இதைக் கொண்டாடுகிறார்கள்.",
+      "themes": {
+        "acharya": "பெருமான் பெயரைவிட நம்மாழ்வார் பெயரே இனிக்கிறது: ஆசார்ய அபிமானத்தின் முன்மாதிரி.",
+        "damodara": "சிறுதாம்பினால் கட்டுண்ட கண்ணனுடன் தொடங்குதல்.",
+        "krishna": "தாமோதர லீலையை நினைவுகூர்தல்."
+      },
+      "desams": [
+        "ஆழ்வார்திருநகரி"
+      ]
+    }
+  ]
+}

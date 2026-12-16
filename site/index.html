@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>அருளிச்செயல் — பாசுரத் தேடல்</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/tiro-tamil@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/tiro-tamil@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/anek-tamil@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/anek-tamil@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/anek-tamil@5/700.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>அருளிச்செயல்</h1>
+    <p>ஆழ்வார் பாசுரங்களைக் கருப்பொருள் வழியே தேட, ஆசார்யர் விளக்கத்துடன்</p>
+  </div>
+  <div class="count"><b id="total">…</b>பாசுரங்கள்</div>
+</header>
+
+<main>
+  <aside>
+    <div class="block">
+      <h3>கருப்பொருள்கள்</h3>
+      <div id="themeGroups"></div>
+    </div>
+    <div class="block">
+      <h3>தேர்வு</h3>
+      <label class="field" for="alwarFilter">ஆழ்வார்</label>
+      <select id="alwarFilter"></select>
+      <label class="field" for="desamFilter">திவ்யதேசம்</label>
+      <select id="desamFilter"></select>
+      <div class="toggle-row">
+        <label for="showTranslit">ஆங்கில எழுத்தில் பாசுரம்</label>
+        <input type="checkbox" id="showTranslit">
+      </div>
+      <div class="toggle-row">
+        <label for="showEnglish">ஆங்கிலப் பொருள்</label>
+        <input type="checkbox" id="showEnglish">
+      </div>
+    </div>
+  </aside>
+
+  <section>
+    <div class="search">
+      <input id="q" type="text" placeholder="தேடுக: சரணாகதி, யசோதை, வேங்கடம், கைங்கர்யம்…" autocomplete="off">
+      <button id="clear">எல்லாம் நீக்கு</button>
+    </div>
+    <div class="suggest">எடுத்துக்காட்டு:
+      <a data-q="சரணாகதி">சரணாகதி</a>
+      <a data-theme="krishna">கண்ணன் லீலைகள்</a>
+      <a data-theme="thayar">பிராட்டி புருஷகாரம்</a>
+      <a data-theme="acharya">ஆசார்ய அபிமானம்</a>
+    </div>
+    <p class="summary" id="summary"></p>
+    <div id="results"><p class="loading">ஏற்றுகிறது…</p></div>
+  </section>
+</main>
+
+<footer>
+  பொருளும் வியாக்கியானக் குறிப்புகளும் ஆசார்யர்களின் விளக்கங்களை அடியொற்றி எங்கள் சொற்களில் எழுதப்பட்ட சுருக்கங்கள்.
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

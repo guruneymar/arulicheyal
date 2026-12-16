@@ -1,0 +1,36 @@
+{
+  "id": "perumal-thirumozhi",
+  "name": "பெருமாள் திருமொழி",
+  "nameEn": "Perumal Thirumozhi",
+  "order": 5,
+  "alwar": "குலசேகராழ்வார்",
+  "alwarEn": "Kulasekhara Alwar",
+  "pasurams": [
+    {
+      "num": "4.9",
+      "tamil": [
+        "செடியாய வல்வினைகள் தீர்க்கும் திருமாலே",
+        "நெடியானே வேங்கடவா நின் கோயிலின் வாசல்",
+        "அடியாரும் வானவரும் அரம்பையரும் கிடந்து இயங்கும்",
+        "படியாய்க் கிடந்து உன் பவள வாய் காண்பேனே"
+      ],
+      "translit": [
+        "seḍiyāya valvinaigaḷ thīrkkum thirumālē",
+        "neḍiyānē vēngaḍavā nin kōyilin vāsal",
+        "aḍiyārum vānavarum arambaiyarum kiḍandhu iyangum",
+        "paḍiyāyk kiḍandhu un pavaḷa vāy kāṇbēnē"
+      ],
+      "meaning": "புதர்போல் அடர்ந்து வளரும் வலிய வினைகளைத் தீர்க்கும் திருமாலே! நெடியவனே! வேங்கடவனே! அடியார்களும் தேவர்களும் அரம்பையரும் வந்து போகும் உன் கோயில் வாசலில் படியாய்க் கிடந்து, உன் பவளம் போன்ற வாயைக் காண்பேனாக.",
+      "english": "O Thirumal, who clears our karma that grows thick like a bush! O tall Lord of Venkatam! May I lie as the step at Your temple door, where devotees, gods and celestial dancers come and go, and gaze at Your coral lips.",
+      "acharya": "பெரியவாச்சான் பிள்ளை",
+      "vyakhyanam": "ஓர் அரசன் வாசற்படியாகக் கிடக்க ஆசைப்படுகிறான். இந்தப் பதிகம் முழுவதும் குலசேகரர் திருவேங்கடத்தில் மீனாகவோ, பறவையாகவோ, மரமாகவோ எந்தப் பிறவியானாலும் வேண்டுகிறார். இங்கே படியைத் தேர்ந்தெடுக்கிறார்: அடியார்கள் மிதித்துச் செல்வதால் அவர்களுக்குத் தொண்டாகும், இடைவிடாமல் பெருமானையும் காணலாம். கருவறை வாசற்படி இன்றும் ‘குலசேகரன் படி’ என்றே அழைக்கப்படுகிறது.",
+      "themes": {
+        "bhagavata": "அடியார்கள் மிதித்துச் செல்லும் படியாக இருக்க விரும்புதல்.",
+        "kainkaryam": "திருவேங்கடத்தில் தொண்டு செய்ய எந்த வடிவமானாலும் போதும்."
+      },
+      "desams": [
+        "திருவேங்கடம்"
+      ]
+    }
+  ]
+}
