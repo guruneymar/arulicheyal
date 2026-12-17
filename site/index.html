@@ -24,15 +24,17 @@
 <main>
   <aside>
     <div class="block">
-      <h3>கருப்பொருள்கள்</h3>
-      <div id="themeGroups"></div>
-    </div>
-    <div class="block">
       <h3>தேர்வு</h3>
+      <label class="field" for="pbFilter">பிரபந்தம்</label>
+      <select id="pbFilter"></select>
       <label class="field" for="alwarFilter">ஆழ்வார்</label>
       <select id="alwarFilter"></select>
       <label class="field" for="desamFilter">திவ்யதேசம்</label>
       <select id="desamFilter"></select>
+      <div class="toggle-row">
+        <label for="notedOnly">விளக்கம் உள்ளவை மட்டும்</label>
+        <input type="checkbox" id="notedOnly">
+      </div>
       <div class="toggle-row">
         <label for="showTranslit">ஆங்கில எழுத்தில் பாசுரம்</label>
         <input type="checkbox" id="showTranslit">
@@ -42,15 +44,20 @@
         <input type="checkbox" id="showEnglish">
       </div>
     </div>
+    <div class="block">
+      <h3>கருப்பொருள்கள்</h3>
+      <div id="themeGroups"></div>
+    </div>
   </aside>
 
   <section>
     <div class="search">
-      <input id="q" type="text" placeholder="தேடுக: சரணாகதி, யசோதை, வேங்கடம், கைங்கர்யம்…" autocomplete="off">
+      <input id="q" type="text" placeholder="தேடுக: சரணாகதி, நரசிம்மன், Venkatam, kainkaryam…" autocomplete="off">
       <button id="clear">எல்லாம் நீக்கு</button>
     </div>
     <div class="suggest">எடுத்துக்காட்டு:
       <a data-q="சரணாகதி">சரணாகதி</a>
+      <a data-q="narasimha">narasimha</a>
       <a data-theme="krishna">கண்ணன் லீலைகள்</a>
       <a data-theme="thayar">பிராட்டி புருஷகாரம்</a>
       <a data-theme="acharya">ஆசார்ய அபிமானம்</a>
@@ -61,6 +68,9 @@
 </main>
 
 <footer>
+  பாசுரங்களின் மூல உரை: <a href="https://www.projectmadurai.org/">Project Madurai</a>; ஒப்பிட்டுத் திருத்தியது
+  <a href="https://github.com/UHH-Tamilex/NalayiratTivviyapPirapantam">ஹாம்பர்க் பல்கலைக்கழகப் பதிப்பு</a> (CC BY-NC-SA 4.0)
+  மற்றும் <a href="https://github.com/raghuyennamalli/NDP_Pann_Prediction">NDP Pann Prediction</a> தொகுப்புகளுடன்.
   பொருளும் வியாக்கியானக் குறிப்புகளும் ஆசார்யர்களின் விளக்கங்களை அடியொற்றி எங்கள் சொற்களில் எழுதப்பட்ட சுருக்கங்கள்.
 </footer>
 

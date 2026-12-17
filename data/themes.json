@@ -6,12 +6,122 @@
         {
           "id": "krishna",
           "name": "கண்ணன் லீலைகள்",
-          "nameEn": "Krishna leelas"
+          "nameEn": "Krishna leelas",
+          "aliases": [
+            "krishna",
+            "krishnavataram",
+            "kannan",
+            "gopala",
+            "govinda",
+            "yashoda",
+            "gokulam",
+            "கண்ணன்",
+            "கிருஷ்ண",
+            "கோவிந்த",
+            "கோபால",
+            "யசோதை",
+            "ஆய்ப்பாடி"
+          ]
         },
         {
           "id": "damodara",
           "name": "தாமோதரன்",
-          "nameEn": "Damodara"
+          "nameEn": "Damodara",
+          "aliases": [
+            "damodara",
+            "damodaran",
+            "tied with rope",
+            "bound",
+            "mortar",
+            "தாமோதர",
+            "கட்டுண்",
+            "கயிறு",
+            "தாம்பு",
+            "உரல்"
+          ]
+        },
+        {
+          "id": "narasimha",
+          "name": "நரசிம்மன்",
+          "nameEn": "Narasimha",
+          "aliases": [
+            "narasimha",
+            "narasimhar",
+            "nrsimha",
+            "nrusimha",
+            "narasingam",
+            "singaperumal",
+            "hiranya",
+            "hiranyakashipu",
+            "prahlada",
+            "prahlad",
+            "நரசிம்ம",
+            "நரசிங்க",
+            "சிங்கப்பெருமாள்",
+            "இரணியன்",
+            "இரணியனை",
+            "அவுணன்",
+            "பிரகலாத",
+            "பிரஹ்லாத"
+          ]
+        },
+        {
+          "id": "trivikrama",
+          "name": "திரிவிக்கிரமன் (உலகளந்தான்)",
+          "nameEn": "Trivikrama",
+          "aliases": [
+            "vamana",
+            "trivikrama",
+            "ulagalandha",
+            "ulagalanda",
+            "measured the worlds",
+            "mahabali",
+            "bali",
+            "வாமன",
+            "திரிவிக்கிரம",
+            "உலகளந்",
+            "மாவலி"
+          ]
+        },
+        {
+          "id": "rama",
+          "name": "இராமன்",
+          "nameEn": "Rama",
+          "aliases": [
+            "rama",
+            "raman",
+            "ramavataram",
+            "ramayana",
+            "ravana",
+            "lanka",
+            "sita",
+            "lakshmana",
+            "hanuman",
+            "kumbhakarna",
+            "இராம",
+            "இராவண",
+            "இலங்கை",
+            "சீதை",
+            "இலக்குமண",
+            "அனுமன்",
+            "கும்பகர்ண",
+            "காகுத்த"
+          ]
+        },
+        {
+          "id": "gajendra",
+          "name": "கஜேந்திர மோட்சம்",
+          "nameEn": "Rescue of Gajendra",
+          "aliases": [
+            "gajendra",
+            "gajendra moksham",
+            "elephant",
+            "crocodile",
+            "கஜேந்திர",
+            "ஆனை",
+            "முதலை",
+            "யானை"
+          ]
         }
       ]
     },
@@ -21,27 +131,85 @@
         {
           "id": "saranagati",
           "name": "சரணாகதி",
-          "nameEn": "Saranagati surrender"
+          "nameEn": "Saranagati",
+          "aliases": [
+            "saranagati",
+            "sharanagati",
+            "surrender",
+            "prapatti",
+            "dvaya",
+            "dvayam",
+            "சரணாகதி",
+            "பிரபத்தி",
+            "அடைக்கலம்",
+            "த்வய"
+          ]
         },
         {
           "id": "paratvam",
           "name": "பரத்துவம்",
-          "nameEn": "Paratvam supremacy"
+          "nameEn": "Paratvam",
+          "aliases": [
+            "paratvam",
+            "paratva",
+            "supremacy",
+            "supreme",
+            "parabrahman",
+            "பரத்துவ",
+            "பரம்பொருள்"
+          ]
         },
         {
           "id": "soulabhyam",
           "name": "சௌலப்யம் (எளிமை)",
-          "nameEn": "Soulabhyam accessibility"
+          "nameEn": "Soulabhyam",
+          "aliases": [
+            "soulabhyam",
+            "saulabhyam",
+            "sowlabhyam",
+            "accessibility",
+            "accessible",
+            "easy to reach",
+            "simplicity",
+            "சௌலப்ய",
+            "எளிமை",
+            "எளியவன்"
+          ]
         },
         {
           "id": "thayar",
           "name": "பிராட்டி புருஷகாரம்",
-          "nameEn": "Thayar mediator purushakaram"
+          "nameEn": "Thayar as mediator",
+          "aliases": [
+            "thayar",
+            "piratti",
+            "lakshmi",
+            "mahalakshmi",
+            "alarmel mangai",
+            "purushakaram",
+            "purushakara",
+            "mediator",
+            "தாயார்",
+            "பிராட்டி",
+            "திருமகள்",
+            "இலக்குமி",
+            "அலர்மேல் மங்கை",
+            "புருஷகார"
+          ]
         },
         {
           "id": "upaya",
           "name": "அவனே உபாயம்",
-          "nameEn": "He alone is the means upaya"
+          "nameEn": "He alone is the means",
+          "aliases": [
+            "upaya",
+            "upayam",
+            "means",
+            "refuge",
+            "siddhopaya",
+            "உபாய",
+            "புகல்"
+          ]
         }
       ]
     },
@@ -51,32 +219,182 @@
         {
           "id": "kainkaryam",
           "name": "கைங்கர்யம்",
-          "nameEn": "Kainkaryam service"
+          "nameEn": "Kainkaryam",
+          "aliases": [
+            "kainkaryam",
+            "kainkarya",
+            "service",
+            "serve",
+            "கைங்கர்ய",
+            "தொண்டு",
+            "ஆட்செய்"
+          ]
         },
         {
           "id": "mangalasasanam",
           "name": "மங்களாசாசனம்",
-          "nameEn": "Mangalasasanam"
+          "nameEn": "Mangalasasanam",
+          "aliases": [
+            "mangalasasanam",
+            "mangalashasanam",
+            "pallandu",
+            "blessing the lord",
+            "மங்களாசாசன",
+            "பல்லாண்டு",
+            "காப்பு"
+          ]
         },
         {
           "id": "bhagavata",
           "name": "அடியார்க்கு அடிமை",
-          "nameEn": "Bhagavata seshatvam devotees"
+          "nameEn": "Serving His devotees",
+          "aliases": [
+            "bhagavata",
+            "bhagavatas",
+            "devotees",
+            "adiyar",
+            "seshatvam",
+            "பாகவத",
+            "அடியார்"
+          ]
         },
         {
           "id": "acharya",
           "name": "ஆசார்ய அபிமானம்",
-          "nameEn": "Acharya bhakti"
+          "nameEn": "Acharya bhakti",
+          "aliases": [
+            "acharya",
+            "acharyan",
+            "guru",
+            "teacher",
+            "nammalwar",
+            "ஆசார்ய",
+            "குரு",
+            "நம்மாழ்வார்",
+            "குருகூர் நம்பி"
+          ]
+        },
+        {
+          "id": "goshti",
+          "name": "அடியார் கூட்டம்",
+          "nameEn": "Gathering of devotees",
+          "aliases": [
+            "satsang",
+            "satsangam",
+            "goshti",
+            "together",
+            "friends",
+            "waking friends",
+            "துயிலெழுப்பு",
+            "கூட்டம்",
+            "கோஷ்டி",
+            "தோழி"
+          ]
+        },
+        {
+          "id": "namasankirtanam",
+          "name": "திருநாமம் பாடுதல்",
+          "nameEn": "Singing His names",
+          "aliases": [
+            "nama sankirtanam",
+            "namasankirtanam",
+            "chanting",
+            "singing names",
+            "bhajan",
+            "bhajanai",
+            "திருநாம",
+            "பேர்பாடி",
+            "நாமசங்கீர்த்தன"
+          ]
+        },
+        {
+          "id": "suprabhatam",
+          "name": "பள்ளியெழுச்சி",
+          "nameEn": "Waking the Lord",
+          "aliases": [
+            "suprabhatam",
+            "waking the lord",
+            "palliyezhuchi",
+            "thiruppalliyezhuchi",
+            "பள்ளியெழுச்சி",
+            "துயிலெழ"
+          ]
         }
       ]
     },
     {
-      "name": "காலம்",
+      "name": "அனுபவம்",
+      "themes": [
+        {
+          "id": "azhagu",
+          "name": "திருமேனி அழகு",
+          "nameEn": "The Lord's beauty",
+          "aliases": [
+            "beauty",
+            "beautiful",
+            "divine form",
+            "thirumeni",
+            "eyes",
+            "lotus eyes",
+            "அழகு",
+            "திருமேனி",
+            "கண்கள்",
+            "திருக்கண்"
+          ]
+        },
+        {
+          "id": "kidantha",
+          "name": "பள்ளிகொண்ட கோலம்",
+          "nameEn": "The reclining Lord",
+          "aliases": [
+            "reclining",
+            "anantasayana",
+            "ranganatha",
+            "paarkadal",
+            "ksheerabdhi",
+            "milk ocean",
+            "adisesha",
+            "serpent bed",
+            "பள்ளிகொண்ட",
+            "பாற்கடல்",
+            "அரவணை",
+            "அனந்தசயன",
+            "ஆதிசேஷ"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "மற்றவை",
       "themes": [
         {
           "id": "margazhi",
           "name": "மார்கழி நோன்பு",
-          "nameEn": "Margazhi nombu"
+          "nameEn": "Margazhi nombu",
+          "aliases": [
+            "margazhi",
+            "margali",
+            "marghazhi",
+            "nombu",
+            "vratam",
+            "pavai nombu",
+            "மார்கழி",
+            "நோன்பு",
+            "பாவை"
+          ]
+        },
+        {
+          "id": "phala",
+          "name": "பலச்ருதி",
+          "nameEn": "Fruit of reciting",
+          "aliases": [
+            "phalashruti",
+            "phala sruti",
+            "benefit of reciting",
+            "fruit of reciting",
+            "பலச்ருதி",
+            "பலன்"
+          ]
         }
       ]
     }
